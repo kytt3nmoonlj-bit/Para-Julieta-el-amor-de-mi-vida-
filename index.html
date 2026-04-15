@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti 💗</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #2b0033, #4b006e, #ff4da6);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* NOMBRE ANIMADO */
+.intro {
+  position: absolute;
+  color: white;
+  font-size: 40px;
+  text-align: center;
+  animation: fadeOut 3s forwards;
+}
+
+@keyframes fadeOut {
+  0% {opacity:1;}
+  100% {opacity:0; visibility:hidden;}
+}
+
+.clouds {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 20%, transparent 20%) repeat;
+  animation: move 20s linear infinite;
+}
+
+@keyframes move {
+  from { transform: translate(0,0); }
+  to { transform: translate(-200px, -200px); }
+}
+
+.card {
+  background: black;
+  color: white;
+  width: 80%;
+  max-width: 500px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 15px;
+  position: relative;
+}
+
+.open-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ff4da6;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.hidden { display: none; }
+
+.text {
+  font-weight: 600;
+}
+
+.hearts {
+  position: absolute;
+  color: pink;
+  animation: float 5s infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-300px); opacity: 0; }
+}
+
+.continue-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #6a00ff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+/* FINAL ANIMADO */
+.final {
+  font-size: 24px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="intro">Julieta 💗</div>
+
+<audio id="music" loop>
+  <source src="https://www.myinstants.com/media/sounds/duvet.mp3" type="audio/mpeg">
+</audio>
+
+<div class="clouds"></div>
+
+<div class="card">
+  <div id="closed">
+    <h2>💌 UNA CARTA PARA TI 💌</h2>
+    <button class="open-btn" onclick="openLetter()">💗Abrir💗</button>
+  </div>
+
+  <div id="open" class="hidden">
+    <p class="text">
+Julieta, te amo demasiado pero mucho 💗<br><br>
+
+Me encanta saber que eres mi novia, que eres la que hace mis noches hermosas y mis días felices desde que llegaste mi mente piensa y piensa en ti lo cual me hace estar enamorándome cada vez más y más te amo quiero que lo nuestro dure mucho tiempo por qué de verdad te amo, la razón por la que hago esto es por qué mi manera de amar es muy linda y intensa lo cual aveces cansa pero si tu me demuestras el mismo o incluso más amor para nada cansa como lo haces ahora me siento muy feliz contigo mucho mucho muchote jsjsajaj 💗<br><br>
+
+Es que eres como ese pensamiento que llega y no sale de la cabeza así como una canción la diferencia es que la canción se va de la mente en unas horas pero tu, te quedas en clase, jugando, patinando, escuchando música, hablando, incluso dormido eh llegado a soñar contigo cosas muy lindas 💗<br><br>
+
+Quiero que sepas que digan lo que digan mi amor por ti no cambiará y la distancia no es ni será obstáculo para yo poder demostrar mi grande amor hacia ti 💖<br><br>
+
+Poco a poco me eh vuelto más dependiente de ti quiero saber cómo estas que haces como amaneciste que te gusta solo que a veces no lo digo por qué no quiero molestar o si estás en algo importante interrumpir 💗<br><br>
+
+Quiero hablar contigo de lo que te gusta conocerte más sabes tus gustos quiero que me cuentes como fue tu día como vas como te sientes quiero saber de ti todo el tiempo por qué aunq suene raro amarte es como una obsesión pero linda 💖<br><br>
+
+Quiero que estés bien que no tengas preocupaciones y que si te sentes mal yo estar para ti perdona si a veces no respondo esk duermo mucho ksdjsj 😭<br><br>
+
+Ahora quiero que sepas que por mas que no parezca soy un poco celoso reviso tu cuenta compartidos hasta seguidos pero no mucho no lo hago por inseguridad ni desconfianza es por q eres mia 💗 y TE AMO de la manera más egoísta 💖<br><br>
+
+Ya dejando eso de lado quiero seguir con las cosas lindas te amo Juli te amo de verdad tu forma de ser me atrae todo de ti me atrae por qué eres hermosa 💖🌹🌸🌷
+    </p>
+
+    <button class="continue-btn" onclick="showPoems()">Continuar</button>
+  </div>
+
+  <div id="poems" class="hidden">
+    <p class="text">
+Te amo con el alma, sin medida <br>
+En cada suspiro, <br>
+En casa herida, eres mi luz, <br>
+Mi paz y mi canto <br>
+Un amor eterno que nunca me planto 💗<br><br>
+
+En cada latido, en mi mente, <br>
+Te llevo en mi ser, mi vida sagrada <br>
+Contigo quiero soñar y volar <br>
+Por qué mi amor por ti no tiene final 💖<br><br>
+
+----------------------------------<br><br>
+
+Eres como una rosa <br>
+Pero eres más que hermosa <br>
+Por qué al igual que las rosas tienes miles de cualidades <br>
+Que te hacen ser preciosa 💗<br><br>
+
+Tienes miles de cosas que te hacen ser fabulosa <br>
+Y por eso es que entre miles de rosas <br>
+Tú eres la más hermosa 🌸💖
+    </p>
+
+    <p class="final">💗 Para siempre tú y yo 💗</p>
+  </div>
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById('closed').classList.add('hidden');
+  document.getElementById('open').classList.remove('hidden');
+
+  let music = document.getElementById("music");
+  music.play();
+
+  createHearts();
+}
+
+function showPoems() {
+  document.getElementById('open').classList.add('hidden');
+  document.getElementById('poems').classList.remove('hidden');
+}
+
+function createHearts() {
+  for (let i = 0; i < 20; i++) {
+    let heart = document.createElement('div');
+    heart.className = 'hearts';
+    heart.innerText = '💗';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.top = '80vh';
+    heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 5000);
+  }
+}
+</script>
+
+</body>
+</html>
